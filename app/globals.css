@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  background: #f7f5ef;
+  color: #1e2528;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.75), rgba(247, 245, 239, 0.95)),
+    #f7f5ef;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
